@@ -1073,6 +1073,23 @@ class _AiAssistDialogState extends State<AiAssistDialog> {
                         ),
                       ),
                     ),
+                    OutlinedButton.icon(
+                      icon: const Icon(Icons.auto_awesome),
+                      label: const Text('Google Gemini'),
+                      onPressed: () async {
+                        await _selectProvider(AiProvider.ownServer);
+                        if (!mounted || _provider != AiProvider.ownServer) return;
+                        const endpoint = 'https://generativelanguage.googleapis.com/v1beta/openai';
+                        if (!AiCredentialStorage.sameServer(
+                            _endpointController.text, endpoint)) {
+                          _apiKeyController.clear();
+                          _typedKeyServer = null;
+                          _endpointController.text = endpoint;
+                          _pickModel('gemini-2.5-flash');
+                          _endpointChanged();
+                        }
+                      },
+                    ),
                     const SizedBox(height: 8),
                     if (_provider == AiProvider.ownServer) ...[
                       _label(theme, s.aiAssistEndpointFieldLabel),

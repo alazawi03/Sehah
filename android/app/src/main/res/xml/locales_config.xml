@@ -9,6 +9,7 @@
      Chinese is a single entry: one Simplified ARB is what we ship, and
      Android matches zh-CN and zh-Hans devices onto it. -->
 <locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="ar"/>
     <locale android:name="cs"/>
     <locale android:name="de"/>
     <locale android:name="en"/>

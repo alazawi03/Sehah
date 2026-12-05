@@ -54,7 +54,7 @@ class AppPalette {
     shadow: Color(0x14403A2E),
     // Deepened from #1FA971 so white-on-accent and accent-as-text both clear
     // WCAG AA (~4.6:1) on the light surface — buttons, nav labels and the ring.
-    accent: Color(0xFF0E7A4D),
+    accent: Color(0xFF076B55),
     onAccent: Color(0xFFFFFFFF),
     carbsColor: Color(0xFFB87410),
     fatColor: Color(0xFFD05536),
@@ -71,7 +71,7 @@ class AppPalette {
     surfaceMuted: Color(0xFF302D28),
     border: Color(0xFF38352F),
     shadow: Color(0x33000000),
-    accent: Color(0xFF34D08A),
+    accent: Color(0xFF63E6AA),
     onAccent: Color(0xFF06281A),
     carbsColor: Color(0xFFF2B45A),
     fatColor: Color(0xFFFF937B),

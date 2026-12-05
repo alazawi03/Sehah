@@ -24,6 +24,7 @@
 /// Flutter and reads the map directly.
 const shippedLocales = <String, String>{
   'en': 'English',
+  'ar': 'العربية',
   'de': 'Deutsch',
   'tr': 'Türkçe',
   'cs': 'Čeština',
