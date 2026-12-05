@@ -129,6 +129,7 @@ flutter:
   uses-material-design: true
 
   assets:
+    - assets/icon/sehah_mark.svg
     - assets/icon/ont_logo_square.svg
     - assets/icon/ont_splash_rings.svg
     - assets/icon/ont_splash_spoon.svg
