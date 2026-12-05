@@ -1,0 +1,45 @@
+name: Sehah Android APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'lib/**'
+      - 'assets/**'
+      - 'android/**'
+      - 'pubspec.*'
+      - '.github/workflows/sehah-android.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: ./.github/actions/setup-flutter-cache
+      - name: Configure development environment
+        env:
+          SEHAH_DB_URL: ${{ secrets.SUPABASE_PROJECT_URL }}
+          SEHAH_DB_KEY: ${{ secrets.SUPABASE_PROJECT_ANON_KEY }}
+        run: |
+          printf 'SENTRY_DNS="https://stub@sentry.io/0"\nSUPABASE_PROJECT_URL="%s"\nSUPABASE_PROJECT_ANON_KEY="%s"\n' "${SEHAH_DB_URL:-https://stub.supabase.co}" "${SEHAH_DB_KEY:-ci-stub}" > .env
+      - run: flutter pub get
+      - run: flutter gen-l10n
+      - run: dart run build_runner build --delete-conflicting-outputs
+      - run: flutter build apk --flavor full --debug
+      - name: Collect APK
+        run: |
+          mkdir -p dist
+          apk=$(find build/app/outputs -type f \( -name 'app-full-debug.apk' -o -name 'app-debug.apk' \) | head -n 1)
+          test -n "$apk"
+          cp "$apk" dist/Sehah.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Sehah-Android
+          path: dist/Sehah.apk
+          if-no-files-found: error
