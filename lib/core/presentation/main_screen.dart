@@ -96,7 +96,7 @@ class _MainScreenState extends State<MainScreen> with WidgetsBindingObserver {
       _checkingHealthRationale = false;
     }
     if (!requested || !mounted) return;
-    await Navigator.of(context).pushNamed(NavigationOptions.healthSyncRoute);
+    // Sehah does not offer workout import.
   }
 
   @override

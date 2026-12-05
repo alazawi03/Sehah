@@ -219,8 +219,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
             if (breakfastIntakeList.isEmpty &&
                 lunchIntakeList.isEmpty &&
                 dinnerIntakeList.isEmpty &&
-                snackIntakeList.isEmpty &&
-                userActivities.isEmpty)
+                snackIntakeList.isEmpty)
               EmptyHint(
                 icon: Icons.add_circle_outline_rounded,
                 title: S.of(context).homeFirstMealHint,

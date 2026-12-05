@@ -581,7 +581,7 @@
   "gramUnit": "g",
   "heightLabel": "Height",
   "homeLabel": "Home",
-  "homeFirstMealHint": "Tap + to log your first meal or activity",
+  "homeFirstMealHint": "Tap + to log your first meal",
   "homeDemoBannerLabel": "You're viewing sample data",
   "homeDemoBannerAction": "Set up your profile",
   "homeDemoBannerConfirmTitle": "Set up your own profile?",
@@ -1910,7 +1910,7 @@
     "description": "Tooltip and screen reader label of the delete button on a recipe ingredient row."
   },
   "sehahDailyGoalTitle": "Daily calorie goal",
-  "sehahFixedGoalDescription": "Your manual daily target stays fixed instead of changing with the automatic calculation or exercise.",
+  "sehahFixedGoalDescription": "Your manual daily target stays fixed until you change it.",
   "sehahAutomaticGoal": "Use automatic calculation",
   "sehahFixedGoal": "Set my own goal",
   "sehahFixedGoalHint": "Enter a positive number up to 10,000 kcal.",

@@ -76,9 +76,7 @@ class _DashboardWidgetState extends State<DashboardWidget> {
     final displaySupplied = usesKilojoules
         ? UnitCalc.kcalToKj(widget.totalKcalSupplied)
         : widget.totalKcalSupplied;
-    final displayBurned = usesKilojoules
-        ? UnitCalc.kcalToKj(widget.totalKcalBurned)
-        : widget.totalKcalBurned;
+    final displayGoal = usesKilojoules ? UnitCalc.kcalToKj(widget.totalKcalDaily) : widget.totalKcalDaily;
 
     final isDark = Theme.of(context).brightness == Brightness.dark;
     final palette = isDark ? AppPalette.dark : AppPalette.light;
@@ -116,10 +114,10 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                     ),
                     Expanded(
                       child: _MiniStat(
-                        icon: Icons.local_fire_department_rounded,
-                        value: '${displayBurned.round()}',
-                        label: S.of(context).burnedLabel,
-                        color: palette.carbsColor,
+                        icon: Icons.track_changes_rounded,
+                        value: '${displayGoal.round()}',
+                        label: S.of(context).goalLabel,
+                        color: progressColor,
                         trailing: true,
                       ),
                     ),

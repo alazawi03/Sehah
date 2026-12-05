@@ -25,7 +25,7 @@ class AddItemBottomSheet extends StatelessWidget {
   const AddItemBottomSheet({
     super.key,
     required this.day,
-    this.showActivityTracking = true,
+    this.showActivityTracking = false,
     this.usesImperialUnits = false,
     this.suggestedType,
   });

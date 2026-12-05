@@ -34,7 +34,6 @@ import 'package:opennutritracker/features/trends/presentation/bloc/trends_bloc.d
 import 'package:opennutritracker/features/settings/presentation/widgets/export_import_dialog.dart';
 import 'package:opennutritracker/features/settings/presentation/widgets/import_custom_food_data_dialog.dart';
 import 'package:opennutritracker/features/settings/presentation/widgets/food_sources_screen.dart';
-import 'package:opennutritracker/features/settings/presentation/widgets/health_sync_screen.dart';
 import 'package:opennutritracker/features/settings/presentation/widgets/nutrient_visibility_screen.dart';
 import 'package:opennutritracker/core/utils/ai_credential_storage.dart';
 import 'package:opennutritracker/features/add_meal/domain/usecase/run_ai_endpoint_probe_usecase.dart';
@@ -395,22 +394,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 tiles: [
                   _SettingsSwitchTile(
                     palette: palette,
-                    icon: Icons.directions_run_rounded,
-                    title: S.of(context).settingsShowActivityTracking,
-                    value: state.showActivityTracking,
-                    onChanged: (bool value) {
-                      _settingsBloc.setShowActivityTracking(value);
-                      _settingsBloc.add(LoadSettingsEvent());
-                      _homeBloc.add(LoadItemsEvent());
-                      // DiaryBloc is a lazy singleton so its loaded state
-                      // survives navigation. Without an explicit reload here
-                      // the diary keeps the stale flag and the per-day
-                      // Activity section stays visible after toggling off.
-                      _diaryBloc.add(const LoadDiaryYearEvent());
-                    },
-                  ),
-                  _SettingsSwitchTile(
-                    palette: palette,
                     icon: Icons.bar_chart_rounded,
                     title: S.of(context).settingsShowMealMacros,
                     value: state.showMealMacros,
@@ -573,18 +556,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     title: S.of(context).settingsFoodSourcesLabel,
                     subtitle: S.of(context).settingsFoodSourcesSubtitle,
                     onTap: () => _openFoodSourcesScreen(context),
-                  ),
-                  SettingsTile(
-                    identifier: 'settings-health-sync',
-                    palette: palette,
-                    icon: Icons.favorite_rounded,
-                    // The platform's own product name, so the row reads as
-                    // the thing users already know ("Health Connect"), not
-                    // as a generic feature label.
-                    title: healthPlatformName,
-                    subtitle: S.of(context).settingsHealthSyncSubtitle,
-                    showChevron: true,
-                    onTap: () => _openHealthSyncScreen(context),
                   ),
                   // Hidden with the rest of the AI features (#1518); the Show AI
                   // features switch under Display brings it back.
@@ -1155,13 +1126,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
     Navigator.of(
       context,
     ).push(MaterialPageRoute<void>(builder: (_) => const FoodSourcesScreen()));
-  }
-
-  void _openHealthSyncScreen(BuildContext context) {
-    // The named route rather than a direct push: Health Connect can ask for
-    // this same screen from outside the app (#927), and one registration is
-    // easier to keep honest than two ways in.
-    Navigator.of(context).pushNamed(NavigationOptions.healthSyncRoute);
   }
 
   Future<void> _confirmClearOffCache(BuildContext context) async {

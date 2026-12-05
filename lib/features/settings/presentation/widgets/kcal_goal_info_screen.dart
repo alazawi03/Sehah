@@ -89,8 +89,7 @@ class _KcalGoalInfoScreenState extends State<KcalGoalInfoScreen> {
               const SizedBox(height: Dimens.spacing12),
               _ManualAdjustmentCard(breakdown: breakdown),
               const SizedBox(height: Dimens.spacing12),
-              _ActivityCard(breakdown: breakdown),
-              const SizedBox(height: Dimens.spacing12),
+
               _ResultCard(breakdown: breakdown),
               const SizedBox(height: Dimens.spacing12),
               _MacroCard(breakdown: breakdown),
@@ -391,6 +390,7 @@ class _ResultCard extends StatelessWidget {
     return _SectionCard(
       title: l10n.kcalGoalInfoResultSection,
       children: [
+        if (breakdown.fixedDailyKcalGoal == null) ...[
         _ValueRow(
           label: l10n.kcalGoalInfoTdeeResultLabel,
           value: EnergyDisplay.formatWithUnit(context, breakdown.tdeeKcal),
@@ -403,10 +403,8 @@ class _ResultCard extends StatelessWidget {
           label: l10n.settingsKcalAdjustmentLabel,
           value: _signedEnergy(context, breakdown.manualKcalAdjustment),
         ),
-        _ValueRow(
-          label: l10n.activityLabel,
-          value: _signedEnergy(context, breakdown.activityKcal),
-        ),
+
+        ],
         const Divider(height: Dimens.spacing20),
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
