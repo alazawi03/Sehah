@@ -857,5 +857,501 @@
   "sehahFixedGoal": "تحديد هدفي بنفسي",
   "sehahFixedGoalHint": "أدخل رقماً موجباً لا يتجاوز 10,000 سعرة.",
   "sehahFixedGoalSave": "حفظ الهدف",
-  "sehahFixedGoalLowWarning": "قد لا يغطي هدف السعرات المنخفض احتياجاتك. يُنصح باستشارة مختص."
+  "sehahFixedGoalLowWarning": "قد لا يغطي هدف السعرات المنخفض احتياجاتك. يُنصح باستشارة مختص.",
+  "weightHistoryAddEntry": "إضافة قياس",
+  "weightHistoryChartEmptyState": "سجّل وزنك في يومين على الأقل لرؤية الاتجاه.",
+  "weightHistoryDateLabel": "التاريخ",
+  "weightHistoryNoEntries": "لا توجد قياسات وزن بعد. أضف أول قياس لبدء المتابعة.",
+  "weightHistoryNoteLabel": "ملاحظة (اختيارية)",
+  "yearsLabel": "{age} سنة",
+  "@yearsLabel": {
+    "placeholders": {
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "logWaterAmountLabel": "إضافة {amount} مل",
+  "@logWaterAmountLabel": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "logWaterAmountLabelFlOz": "إضافة {amount} أونصة سائلة",
+  "@logWaterAmountLabelFlOz": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "logWaterDialogTitle": "تسجيل شرب الماء",
+  "logWaterNothingToUndoLabel": "لا شيء للتراجع عنه",
+  "logWaterUndoLabel": "التراجع عن آخر إضافة",
+  "mlLabel": "مل",
+  "settingsWaterGoalDescription": "يُستخدم في مؤشر الماء على الرئيسية.",
+  "settingsWaterGoalLabel": "هدف الماء اليومي",
+  "waterChipLabel": "{current} / {goal} مل",
+  "@waterChipLabel": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "waterChipLabelFlOz": "{current} / {goal} أونصة سائلة",
+  "@waterChipLabelFlOz": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "zincLabel": "الزنك",
+  "profileImageLabel": "إضافة صورة",
+  "profileImageReplace": "تغيير الصورة",
+  "profileImageRemove": "حذف الصورة",
+  "switchProfileLabel": "تبديل الملف الشخصي",
+  "addProfileLabel": "إضافة ملف شخصي",
+  "manageProfilesLabel": "إدارة الملفات الشخصية",
+  "editProfileTitle": "تعديل الملف الشخصي",
+  "profileNameLabel": "الاسم",
+  "profileNameHint": "اسم الملف الشخصي",
+  "defaultProfileName": "الملف الشخصي 1",
+  "profileActiveLabel": "نشط",
+  "deleteProfileConfirmTitle": "حذف الملف الشخصي؟",
+  "deleteProfileConfirmContent": "سيُحذف الملف وجميع بياناته نهائياً. لا يمكن التراجع.",
+  "copyToProfileLabel": "نسخ إلى ملف شخصي",
+  "copiedToProfileSnackbar": "تم نسخ الوجبة إلى الملف",
+  "copyActionLabel": "نسخ",
+  "scannerLockOrientationTooltip": "تثبيت الاتجاه العمودي",
+  "scannerUnlockOrientationTooltip": "السماح بالتدوير",
+  "bulkAddTitle": "إضافة عدة عناصر",
+  "bulkAddInputHint": "بيضتان، 100 غ خبز، قهوة سوداء",
+  "bulkAddParseLabel": "البحث عن الأطعمة",
+  "voiceInputStartTooltip": "أملِ وصف وجبتك",
+  "voiceInputStopTooltip": "إيقاف الاستماع",
+  "voiceInputLanguageTooltip": "لغة الإملاء: {language}. اضغط للتبديل.",
+  "@voiceInputLanguageTooltip": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceInputPermissionDenied": "اسمح بالوصول إلى الميكروفون والتعرف على الكلام لإملاء الوجبة.",
+  "voiceInputUnavailable": "التعرف على الكلام غير متاح على هذا الجهاز.",
+  "bulkAddSubmitLabel": "{count, plural, =1{تسجيل عنصر واحد} other{تسجيل {count} عنصر}}",
+  "@bulkAddSubmitLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkAddNoMatchLabel": "لم نجد عنصراً مطابقاً",
+  "bulkAddUncertainLabel": "تحقق من المطابقة",
+  "bulkAddSkipLabel": "تخطي",
+  "bulkAddIncludeLabel": "تضمين",
+  "bulkAddChooseFoodLabel": "اختر طعاماً آخر",
+  "bulkAddNothingToLogLabel": "لا شيء للتسجيل بعد",
+  "bulkAddSearchFailedLabel": "تعذر البحث عن هذه الأطعمة",
+  "bulkAddCheckAmountLabel": "تحقق من وحدة هذه الكمية",
+  "bulkAddDefaultAmountLabel": "الكمية غير محددة",
+  "bulkAddErrorInvalidName": "العنصر {number}: اسم الطعام غير صالح",
+  "@bulkAddErrorInvalidName": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkAddErrorQuantityTooSmall": "العنصر {number}: يجب أن تكون الكمية أكبر من صفر",
+  "@bulkAddErrorQuantityTooSmall": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkAddErrorQuantityTooLarge": "العنصر {number}: يجب ألا تتجاوز الكمية {bound}",
+  "@bulkAddErrorQuantityTooLarge": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "bound": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkAddRowQuantityInvalid": "أدخل رقماً بمنزلتين عشريتين على الأكثر",
+  "bulkAddRowQuantityTooSmall": "يجب أن تكون الكمية أكبر من صفر",
+  "bulkAddRowQuantityTooLarge": "يجب ألا تتجاوز الكمية {bound}",
+  "@bulkAddRowQuantityTooLarge": {
+    "placeholders": {
+      "bound": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsAiAssistNotConfiguredLabel": "معطل — لا يوجد مفتاح محفوظ",
+  "settingsAiAssistOnLabel": "مفعّل",
+  "settingsAiAssistPausedLabel": "متوقف مؤقتاً — المفتاح محفوظ",
+  "settingsAiAssistEnabledLabel": "استخدام المساعدة الذكية",
+  "aiAssistExperimentalLabel": "تجريبي",
+  "aiAssistExperimentalNote": "قد تتغير هذه الميزة أو تُزال، وقد يتغير المزودون والنماذج المتاحة.",
+  "aiConsentTitle": "قبل تفعيل الميزة",
+  "bulkAddModelHintLabel": "يمكن لنموذج ذكي قراءة هذا نيابة عنك",
+  "bulkAddModelHintKeyLabel": "باستخدام مفتاح API الخاص بك",
+  "aiConsentChangeProviderNote": "يمكنك تغيير المزود لاحقاً. تظهر شروط كل مزود في الإعدادات، ولا يُرسل شيء تكتبه أو تصوره حتى تستخدم الميزة.",
+  "aiConsentOwnServerCheckNote": "عند حفظ عنوان الخادم، يسأله التطبيق عن النماذج المتاحة ويجري اختبار إعداد واحد باستخدام نص وصورة نموذجيين من التطبيق، لا من بياناتك.",
+  "aiConsentAgreeLabel": "أفهم ذلك",
+  "aiAssistDisclosureCommon": "لا يُرسل سجلك أو ملفك الشخصي. تأتي القيم الغذائية دائماً من قواعد بيانات الطعام لا من النموذج. يُحفظ المفتاح على هذا الجهاز فقط؛ لا يراه مشروع التطبيق ولا يدفع مقابل استخدامه.",
+  "aiAssistDisclosureAnthropic": "عند حفظ المفتاح يُرسل النص الذي تكتبه في شاشة إضافة العناصر والصورة التي تختار قراءتها إلى Anthropic. تُرسل الصورة لذلك الطلب فقط ولا تُحفظ في التطبيق.",
+  "aiAssistDisclosureOpenRouter": "عند حفظ المفتاح، يُرسل النص والصورة التي تختارها إلى OpenRouter الذي يمررها إلى مزود النموذج. يمرر أيضاً معرّفاً مرتبطاً بالحساب في كل طلب ولا يمكن تعطيل ذلك. لا يحتفظ بالمحتوى بعد توجيه الطلب إلا لرصد إساءة الاستخدام والأمان والفوترة والامتثال القانوني. يحتفظ مزود النموذج بالبيانات وفق سياسته.",
+  "aiAssistDisclosureOpenAI": "عند حفظ المفتاح، يُرسل النص والصورة التي تختارها إلى OpenAI. يحتفظ OpenAI بما ترسله لمدة تصل إلى 30 يوماً لمراقبة إساءة الاستخدام، ولمدة أطول إذا تطلب القانون أو كانت ضرورية لحماية خدماته أو طرف ثالث من الضرر.",
+  "aiAssistProviderOwnServerLabel": "خادمك الخاص",
+  "aiAssistModelFieldLabel": "اسم النموذج",
+  "aiAssistDisclosureOwnServerSecure": "عند حفظ العنوان، يُرسل نص الوجبة والصورة التي تختارها إلى {host}، وهو خادم تديره بنفسك. لا يستلمها طرف ثالث، ولا علاقة للمشروع بذلك الخادم ولا يمكنه ضمان ما يحتفظ به. الاتصال مشفر.",
+  "@aiAssistDisclosureOwnServerSecure": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAssistDisclosureOwnServerPlaintext": "عند حفظ العنوان، يُرسل نص الوجبة والصورة التي تختارها إلى {host}، وهو خادم تديره بنفسك. لا يستلمها طرف ثالث، ولا علاقة للمشروع بالخادم ولا يمكنه ضمان ما يحتفظ به. يستخدم العنوان HTTP غير المشفر؛ يمكن لمن على الشبكة بين الهاتف والخادم قراءة البيانات المرسلة.",
+  "@aiAssistDisclosureOwnServerPlaintext": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAssistDisclosureOwnServerGemini": "عند حفظ العنوان، يُرسل نص الوجبة والصورة التي تختارها إلى واجهة Gemini التابعة لـ Google على {host}. هذا ليس خادماً تديره بنفسك؛ تستقبل Google البيانات ولا علاقة للمشروع بها. في الاستخدام المجاني قد تستخدم Google ما ترسله لتحسين منتجاتها والتعلم الآلي وقد يراجعه أشخاص. في الاستخدام المدفوع، وفي جميع الاستخدامات بالمنطقة الاقتصادية الأوروبية وسويسرا وبريطانيا، لا تستخدمه لتحسين المنتجات، لكنها تسجله لمدة محدودة لرصد إساءة الاستخدام.",
+  "@aiAssistDisclosureOwnServerGemini": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAssistEndpointInvalidLabel": "أدخل عنواناً يبدأ بـ http:// أو https://",
+  "aiAssistModelRequiredLabel": "حدد اسم النموذج الذي يستخدمه الخادم.",
+  "aiAssistEndpointPublicPlaintextLabel": "العنوان عام وغير مشفر، لذلك تُرفض الطلبات إليه. استخدم HTTPS أو عنواناً خاصاً.",
+  "aiAssistProbeSectionLabel": "اختبار الإعداد",
+  "aiAssistProbeRunningLabel": "جارٍ اختبار الخادم. يجري الاختباران بالتتابع؛ انتظر حتى {minutes, plural, one{دقيقة} other{{minutes} دقيقة}}. يمكنك الإغلاق والعودة لرؤية النتيجة.",
+  "@aiAssistProbeRunningLabel": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "aiAssistProbeCheckLabel": "اختبار هذا الخادم",
+  "aiAssistProbeTextLabel": "نص الوجبة",
+  "aiAssistProbePhotoLabel": "الصور",
+  "aiAssistProbePassedLabel": "تم الاختبار — استجاب الخادم بعناصر.",
+  "aiAssistProbeUnknownLabel": "لم يُختبر بعد.",
+  "aiAssistProbeNoAnswerLabel": "تم الاختبار دون استجابة. أعد المحاولة عندما يصبح الخادم متاحاً.",
+  "aiAssistProbeTextFailedLabel": "تم الاختبار — لم يُرجع النموذج عناصر. لا يزال المحلل المحلي يقرأ الوجبات المكتوبة، ويمكنك تجربته.",
+  "aiAssistProbePhotoFailedLabel": "تم الاختبار — لم يُرجع النموذج عناصر من الصورة، لذلك لا تتوفر قراءة الصور لهذا الخادم.",
+  "aiAssistPickModelLabel": "اختر نموذجاً",
+  "aiAssistModelsUnreachableLabel": "تعذر الوصول إلى {host}. قد يكون متوقفاً أو على شبكة أخرى أو خلف VPN. اكتب اسم النموذج بدلاً من ذلك.",
+  "@aiAssistModelsUnreachableLabel": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAssistModelsEmptyLabel": "استجاب {host} دون قائمة نماذج. اكتب اسم النموذج بدلاً من ذلك.",
+  "@aiAssistModelsEmptyLabel": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAssistModelsRejectedLabel": "استجاب {host} دون قائمة نماذج. تحقق من العنوان أو اكتب اسم النموذج.",
+  "@aiAssistModelsRejectedLabel": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAssistModelsInsecureLabel": "لم يُرسل شيء: العنوان عام وغير مشفر. استخدم HTTPS أو اكتب اسم النموذج.",
+  "aiAssistServedByLabel": "مقدم من {provider}",
+  "@aiAssistServedByLabel": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAssistModelCheaperLabel": "أقل تكلفة وأضعف مع الصور منخفضة الجودة",
+  "aiAssistModelMoreItemsLabel": "يستخرج عناصر أكثر من الصورة",
+  "aiAssistModelCheapestLabel": "الأقل تكلفة في هذه القائمة",
+  "aiAssistModelCheaperThanRecommendedLabel": "أقل تكلفة من النموذج الموصى به",
+  "@aiAssistModelCheaperThanRecommendedLabel": {
+    "description": "Note under a model in the AI settings: it costs less than the first (recommended) model. A price fact only, no claim about quality."
+  },
+  "aiAssistNoKeyForProviderLabel": "لا يوجد مفتاح محفوظ لهذا المزود.",
+  "aiAssistKeyFieldLabel": "مفتاح API لـ {provider}",
+  "@aiAssistKeyFieldLabel": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAssistKeySavedLabel": "المفتاح محفوظ",
+  "aiAssistRemoveKeyLabel": "حذف المفتاح",
+  "bulkAddReadByModelLabel": "قرأها الذكاء الاصطناعي — راجع كل صف",
+  "bulkAddModelKeyRejectedLabel": "لم يعمل الذكاء الاصطناعي: رُفض مفتاح API.",
+  "bulkAddModelUnsupportedLabel": "لم يعمل الذكاء الاصطناعي: تعذر استخدام النموذج المحدد.",
+  "bulkAddModelNoCreditLabel": "لم يعمل الذكاء الاصطناعي: رصيد حساب المزود غير كافٍ.",
+  "bulkAddModelInsecureServerLabel": "لم يعمل الذكاء الاصطناعي: العنوان عام وغير مشفر.",
+  "bulkAddModelTimedOutLabel": "لم يعمل الذكاء الاصطناعي: انتهت مهلة استجابة الخادم.",
+  "bulkAddWaitElapsedLabel": "انتظار الخادم · {seconds} ثانية",
+  "@bulkAddWaitElapsedLabel": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "bulkAddWaitModelLoadingLabel": "قد يكون الخادم بصدد تحميل النموذج. قد يستغرق أول طلب بعد فترة دقيقة أو دقيقتين، وهذا طبيعي.",
+  "bulkAddPhotoLabel": "قراءة صورة",
+  "bulkAddPhotoDisclosureCommon": "لا يحتفظ التطبيق بنسخة من الصورة ولا يضمّنها في ملفات التصدير.",
+  "bulkAddPhotoDisclosureAnthropic": "تُرسل الصورة إلى Anthropic للتعرف على الأطعمة الموجودة فيها.",
+  "bulkAddPhotoDisclosureOpenRouter": "تُرسل الصورة إلى OpenRouter الذي يمررها إلى {provider} للتعرف على الأطعمة.",
+  "@bulkAddPhotoDisclosureOpenRouter": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "bulkAddPhotoDisclosureOpenAI": "تُرسل الصورة إلى OpenAI للتعرف على الأطعمة. يحتفظ بها لمدة تصل إلى 30 يوماً لرصد إساءة الاستخدام، ولمدة أطول إذا تطلب القانون أو كانت ضرورية لحماية خدماته أو طرف ثالث.",
+  "bulkAddPhotoDisclosureOwnServer": "تُرسل الصورة إلى {host} للتعرف على الأطعمة الموجودة فيها.",
+  "@bulkAddPhotoDisclosureOwnServer": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "bulkAddReadFromPhotoLabel": "قراءة من صورة — تحقق من كل طعام وكميته",
+  "bulkAddPhotoUnavailableLabel": "فعّل مساعدة الوجبات الذكية في الإعدادات لقراءة الصور",
+  "bulkAddPhotoKeyRejectedLabel": "رُفض مفتاح API. تحقق منه في الإعدادات.",
+  "bulkAddPhotoCameraFailedLabel": "تعذر فتح الكاميرا. تحقق من إذن الكاميرا وحاول مجدداً.",
+  "bulkAddPhotoFailedLabel": "تعذرت قراءة الصورة. تحقق من الاتصال وحاول مجدداً.",
+  "bulkAddPhotoUnreadableLabel": "تعذر استخدام الصورة. جرّب صورة أخرى.",
+  "bulkAddPhotoUnsupportedLabel": "لا يستطيع النموذج قراءة الصور. اختر آخر من الإعدادات أو اكتب العناصر.",
+  "bulkAddPhotoNoCreditLabel": "تعذر دفع تكلفة الطلب؛ رصيد حساب المزود غير كافٍ. اشحن الرصيد أو اكتب العناصر.",
+  "bulkAddPhotoNoFoodLabel": "لم يُعثر على طعام في الصورة. جرّب صورة أخرى أو اكتب العناصر.",
+  "addMealSnapMealLabel": "صوّر وجبتك",
+  "addMealDescribeLabel": "صف وجبتك",
+  "bulkAddReviewTitle": "مراجعة العناصر",
+  "bulkAddUpdateMatchesLabel": "تحديث المطابقات",
+  "bulkAddYourPhotoLabel": "صورتك",
+  "bulkAddRetakeLabel": "إعادة التصوير",
+  "addToListLabel": "إضافة إلى القائمة",
+  "bulkAddToListLabel": "{count, plural, =1{إضافة عنصر واحد} other{إضافة {count} عنصر}}",
+  "@bulkAddToListLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logTrayTitle": "للتسجيل · {count}",
+  "@logTrayTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logTrayRemoveLabel": "إزالة من القائمة",
+  "logTrayAddedLabel": "تمت الإضافة إلى القائمة",
+  "logTrayLogFailedLabel": "تعذر تسجيل العناصر. حاول مجدداً.",
+  "calendarPreviousMonthLabel": "الشهر السابق",
+  "@calendarPreviousMonthLabel": {
+    "description": "Screen reader label of the Diary calendar's left arrow."
+  },
+  "calendarNextMonthLabel": "الشهر التالي",
+  "@calendarNextMonthLabel": {
+    "description": "Screen reader label of the Diary calendar's right arrow."
+  },
+  "removeIngredientLabel": "إزالة المكون",
+  "@removeIngredientLabel": {
+    "description": "Tooltip and screen reader label of the delete button on a recipe ingredient row."
+  },
+  "quickAddAddedSnack": "تمت الإضافة إلى {mealType}",
+  "@quickAddAddedSnack": {
+    "placeholders": {
+      "mealType": {
+        "type": "String"
+      }
+    }
+  },
+  "quickAddBottomSheetTitle": "إضافة سريعة",
+  "quickAddCardLabel": "إضافة سريعة",
+  "quickAddCarbsHint": "كربوهيدرات (غ، اختياري)",
+  "quickAddDefaultName": "إضافة سريعة",
+  "quickAddEnergyLabelKcal": "الطاقة (سعرة)",
+  "quickAddEnergyLabelKj": "الطاقة (كيلوجول)",
+  "quickAddFatHint": "دهون (غ، اختياري)",
+  "quickAddProteinHint": "بروتين (غ، اختياري)",
+  "quickAddSubmitLabel": "إضافة",
+  "quickAddTitleHint": "العنوان",
+  "quantityLabel": "الكمية",
+  "per100gmlLabel": "لكل 100 غ/مل",
+  "perServingLabel": "لكل حصة",
+  "recipesLabel": "الوصفات",
+  "recipesEmptyLabel": "لا توجد وصفات بعد",
+  "recipesEmptyHint": "أنشئ وجبة من عدة مكونات وأعد استخدامها كأي طعام آخر.",
+  "recipeNameLabel": "اسم الوصفة",
+  "recipeNameRequiredLabel": "يجب تسمية الوصفة",
+  "recipeIngredientsLabel": "المكونات",
+  "recipeAddIngredientLabel": "إضافة مكون",
+  "recipeIngredientCountLabel": "{count} مكون",
+  "@recipeIngredientCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recipeIngredientAmountLabel": "الكمية",
+  "recipeIngredientUnitLabel": "الوحدة",
+  "recipeNeedsIngredientsLabel": "أضف مكوناً واحداً على الأقل",
+  "recipeNoIngredientsLabel": "لا توجد مكونات بعد",
+  "recipeNutritionPer100Label": "لكل 100 غ",
+  "recipeNutritionPreviewLabel": "إجمالي القيم الغذائية",
+  "recipeSaveLabel": "حفظ الوصفة",
+  "recipeSaveErrorLabel": "تعذر حفظ الوصفة.",
+  "recipeLogCtaLabel": "تسجيل هذه الوصفة",
+  "recipeSaveForLaterLabel": "حفظ للمرة القادمة",
+  "recipeSaveForLaterDescription": "فعّل هذا الخيار للاحتفاظ بالوجبة في القائمة المحفوظة للمرة القادمة. اتركه معطلاً للوجبات التي لن تكررها.",
+  "recipeServingsCountLabel": "عدد الحصص (اختياري)",
+  "recipeServingsCountHelper": "يسمح بتسجيل الوصفة بالحصص بدلاً من الغرامات.",
+  "recipeTotalWeightLabel": "الوزن الإجمالي (غ)",
+  "recipeTotalWeightCalculatedHelper": "يُحسب من المكونات. تُقدّر السوائل بـ 1 مل ≈ 1 غ.",
+  "recipeTotalWeightManualHelper": "أُدخل يدوياً، لذلك لا يتغير بتغيير المكونات.",
+  "recipeTotalWeightUseIngredientTotalButton": "استخدام إجمالي المكونات",
+  "recipeInvalidTotalWeightLabel": "يجب أن يكون الوزن الإجمالي أكبر من صفر",
+  "recipeTagsLabel": "الوسوم",
+  "recipeTagsHelper": "افصل بفاصلة، مثل الفطور، نباتي",
+  "recipeDescriptionLabel": "الوصف (اختياري)",
+  "recipeImageLabel": "إضافة صورة",
+  "recipeImagePickFromGallery": "اختيار من المعرض",
+  "recipeImageTakePhoto": "التقاط صورة",
+  "recipeImageRemove": "حذف الصورة",
+  "recipeImageReplace": "استبدال الصورة",
+  "recipeDeleteConfirmTitle": "حذف الوصفة؟",
+  "recipeDeleteConfirmContent": "ستبقى السجلات السابقة لهذه الوصفة في يومياتك.",
+  "recipesFilterAllLabel": "الكل",
+  "recipesLoadErrorLabel": "تعذر تحميل الوصفات. حاول لاحقاً.",
+  "scanProductLabel": "مسح المنتج",
+  "scannerManualEntryButton": "إدخال الرمز يدوياً",
+  "scannerManualEntryDialogTitle": "أدخل الباركود",
+  "scannerManualEntryFieldHint": "8 إلى 14 رقماً",
+  "scannerManualEntryInvalid": "الباركود غير صالح. تحقق من الأرقام وحاول مجدداً.",
+  "scannerManualEntrySubmit": "بحث",
+  "settingsMacroSplitLabel": "توزيع المغذيات الكبرى",
+  "settingsKcalAdjustmentLabel": "تعديل السعرات اليومي",
+  "settingsKjAdjustmentLabel": "تعديل الكيلوجول اليومي",
+  "settingsKcalGoalInfoLabel": "كيف يُحسب هدفك",
+  "settingsDayStartLabel": "يبدأ اليوم في",
+  "settingsDayStartHourLabel": "{hour}:00",
+  "@settingsDayStartHourLabel": {
+    "placeholders": {
+      "hour": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsDayStartTimeLabel": "{hour}:{minute}",
+  "@settingsDayStartTimeLabel": {
+    "placeholders": {
+      "hour": {
+        "type": "int"
+      },
+      "minute": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDayStartHoursPickerLabel": "الساعات",
+  "settingsDayStartMinutesPickerLabel": "الدقائق",
+  "settingsDayStartDescription": "اختر ساعة بداية يومك. تُحسب الوجبات قبلها ضمن اليوم السابق، وهو مفيد عند تناول الطعام متأخراً.",
+  "settingsPerMealKcalShareLabel": "توزيع السعرات على الوجبات",
+  "settingsPerMealKcalShareDescription": "وزّع هدف السعرات بين الفطور والغداء والعشاء والوجبات الخفيفة. يجب أن يكون الإجمالي 100%.",
+  "settingsNutrientsSubtitle": "اختر المغذيات الظاهرة في سجل اليوم",
+  "settingsNutrientsHelp": "اختر المغذيات التي تظهر في لوحة اليوم. يمكنك إعادة إظهار المخفي في أي وقت.",
+  "settingsNutrientGoalsHint": "أهداف شخصية لكل مغذٍ في اللوحة اليومية. يستخدمها السجل بدلاً من القيم المرجعية عند تحديدها.",
+  "settingsShowAiFeaturesSubtitle": "تصوير الوجبات والمساعدة الذكية. عند الإيقاف لا يُرسل شيء إلى نموذج ذكاء اصطناعي.",
+  "settingsNotificationsTimeLabel": "وقت التذكير: {time}",
+  "@settingsNotificationsTimeLabel": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsMaterialYouSubtitle": "مطابقة ألوان خلفية هاتفك على أندرويد 12 فأحدث.",
+  "settingsAccentSubtitleCustom": "مخصص",
+  "settingsAccentSubtitleDefault": "افتراضي",
+  "settingsAccentPresetsHeader": "اختر لوناً",
+  "settingsAccentCustomColour": "لون مخصص…",
+  "settingsAccentCustomSubtitle": "افتح محدد الألوان لاختيار دقيق",
+  "settingsAccentHexLabel": "رمز اللون",
+  "settingsAccentHexInvalid": "رمز اللون غير صالح — ست خانات من 0-9 وA-F.",
+  "settingsAccentHueTitle": "لون التطبيق",
+  "settingsAccentHueDisabledHint": "أوقف ألوان النظام لاختيار لون مخصص.",
+  "settingsAccentHueReset": "إعادة الضبط",
+  "settingsDisclaimerLabel": "إخلاء المسؤولية",
+  "settingsReportErrorLabel": "الإبلاغ عن خطأ",
+  "settingsSystemLabel": "النظام",
+  "privacyPolicyLabel": "سياسة الخصوصية",
+  "readLabel": "قرأت سياسة الخصوصية وأوافق عليها.",
+  "warningLabel": "تحذير",
+  "servingLabel": "حصة",
+  "servingSizeLabelImperial": "حصة واحدة (أونصة/أونصة سائلة)",
+  "servingSizeLabelMetric": "حصة واحدة",
+  "unitLabel": "الوحدة",
+  "proteinLabelShort": "ب",
+  "suppliedLabel": "المستهلك",
+  "suggestedLabel": "مقترح",
+  "weeklyWeightGoalLabel": "المعدل الأسبوعي",
+  "weeklyWeightGoalKgPerWeek": "{rate} كغ/أسبوع",
+  "@weeklyWeightGoalKgPerWeek": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "weeklyWeightGoalLbsPerWeek": "{rate} رطل/أسبوع",
+  "@weeklyWeightGoalLbsPerWeek": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "weeklyWeightGoalNoneLabel": "غير محدد"
 }
