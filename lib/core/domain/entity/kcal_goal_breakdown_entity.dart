@@ -58,6 +58,7 @@ class KcalGoalBreakdownEntity extends Equatable {
   /// TDEE + effective adjustment + manual offset + activity kcal, and always
   /// equals [CalorieGoalCalc.getTotalKcalGoal] for the same inputs.
   final double totalKcalGoal;
+  final double? fixedDailyKcalGoal;
 
   // Macronutrient split derived from [totalKcalGoal]. The fractions are the
   // effective ones — the user's custom split when set, otherwise the
@@ -92,6 +93,7 @@ class KcalGoalBreakdownEntity extends Equatable {
     required this.manualKcalAdjustment,
     required this.activityKcal,
     required this.totalKcalGoal,
+    this.fixedDailyKcalGoal,
     required this.carbsFractionGoal,
     required this.fatsFractionGoal,
     required this.proteinsFractionGoal,
@@ -111,6 +113,7 @@ class KcalGoalBreakdownEntity extends Equatable {
   factory KcalGoalBreakdownEntity.compute({
     required UserEntity user,
     double? userKcalAdjustment,
+    double? fixedDailyKcalGoal,
     required double totalKcalActivities,
     double? userCarbsGoalPct,
     double? userFatsGoalPct,
@@ -174,7 +177,7 @@ class KcalGoalBreakdownEntity extends Equatable {
       taperEnabled: user.caloriesTaperEnabled,
     );
 
-    final totalGoal = CalorieGoalCalc.getTotalKcalGoal(
+    final totalGoal = fixedDailyKcalGoal ?? CalorieGoalCalc.getTotalKcalGoal(
       user,
       totalKcalActivities,
       kcalUserAdjustment: userKcalAdjustment,
@@ -216,6 +219,7 @@ class KcalGoalBreakdownEntity extends Equatable {
       manualKcalAdjustment: userKcalAdjustment ?? 0,
       activityKcal: totalKcalActivities,
       totalKcalGoal: totalGoal,
+      fixedDailyKcalGoal: fixedDailyKcalGoal,
       carbsFractionGoal: userCarbsGoalPct ?? MacroCalc.defaultCarbsPercentageGoal,
       fatsFractionGoal: userFatsGoalPct ?? MacroCalc.defaultFatsPercentageGoal,
       proteinsFractionGoal:
@@ -249,6 +253,7 @@ class KcalGoalBreakdownEntity extends Equatable {
     manualKcalAdjustment,
     activityKcal,
     totalKcalGoal,
+    fixedDailyKcalGoal,
     carbsFractionGoal,
     fatsFractionGoal,
     proteinsFractionGoal,

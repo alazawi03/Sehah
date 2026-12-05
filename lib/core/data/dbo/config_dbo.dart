@@ -220,6 +220,8 @@ class ConfigDBO extends HiveObject {
   // (`DeleteAllUserDataUsecase`). Null means no tip.
   @HiveField(42)
   bool? hasLeftTip;
+  @HiveField(43)
+  double? fixedDailyKcalGoal;
 
   ConfigDBO(
     this.hasAcceptedDisclaimer,
@@ -262,6 +264,7 @@ class ConfigDBO extends HiveObject {
     this.trackedDaysOffsetMinutes,
     this.localeSyncSeeded,
     this.hasLeftTip,
+    this.fixedDailyKcalGoal,
   });
 
   factory ConfigDBO.empty() =>
@@ -276,6 +279,7 @@ class ConfigDBO extends HiveObject {
     usesImperialFoodUnits: entity.usesImperialFoodUnits,
     usesImperialHeightUnits: entity.usesImperialHeightUnits,
     bodyWeightUnitIndex: entity.bodyWeightUnit.index,
+    fixedDailyKcalGoal: entity.fixedDailyKcalGoal,
   );
 
   factory ConfigDBO.fromJson(Map<String, dynamic> json) =>

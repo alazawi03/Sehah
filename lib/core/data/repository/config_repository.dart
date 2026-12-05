@@ -76,6 +76,8 @@ class ConfigRepository {
     await _configDataSource.setConfigBodyWeightUnitIndex(unit.index);
   }
 
+  Future<void> setFixedDailyKcalGoal(double? goal) => _configDataSource.setFixedDailyKcalGoal(goal);
+
   Future<double> getConfigKcalAdjustment() async {
     return await _configDataSource.getKcalAdjustment();
   }

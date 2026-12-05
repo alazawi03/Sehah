@@ -95,6 +95,11 @@ class _DashboardWidgetState extends State<DashboardWidget> {
             padding: const EdgeInsets.fromLTRB(Dimens.spacing24, Dimens.spacing20, Dimens.spacing24, Dimens.spacing24),
             child: Column(
               children: [
+                Row(children: [
+                  Expanded(child: Text(S.of(context).sehahDailyGoalTitle, style: textTheme.titleMedium)),
+                  Text('${(usesKilojoules ? UnitCalc.kcalToKj(widget.totalKcalDaily) : widget.totalKcalDaily).round()} ${usesKilojoules ? S.of(context).kjLabel : S.of(context).kcalLabel}', style: textTheme.labelLarge?.copyWith(color: progressColor)),
+                ]),
+                const SizedBox(height: 20),
                 Row(
                   children: [
                     // Two equal halves; each stat pins itself to its card
@@ -141,8 +146,8 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                       behavior: HitTestBehavior.opaque,
                       onTap: _openKcalGoalInfoScreen,
                       child: CircularPercentIndicator(
-                        radius: 90,
-                        lineWidth: 16,
+                        radius: 96,
+                        lineWidth: 12,
                         percent: gaugeValue.clamp(0.0, 1.0),
                         animation: true,
                         // The dashboard's first-ever build of a session (a

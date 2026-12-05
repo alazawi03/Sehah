@@ -47,10 +47,10 @@ class AppPalette {
 
   static const light = AppPalette(
     brightness: Brightness.light,
-    canvas: Color(0xFFF7F4EF),
+    canvas: Color(0xFFF3F7F5),
     surface: Color(0xFFFFFFFF),
-    surfaceMuted: Color(0xFFEFEAE1),
-    border: Color(0xFFE7E1D6),
+    surfaceMuted: Color(0xFFE6F0EB),
+    border: Color(0xFFDCE8E1),
     shadow: Color(0x14403A2E),
     // Deepened from #1FA971 so white-on-accent and accent-as-text both clear
     // WCAG AA (~4.6:1) on the light surface — buttons, nav labels and the ring.
@@ -59,17 +59,17 @@ class AppPalette {
     carbsColor: Color(0xFFB87410),
     fatColor: Color(0xFFD05536),
     proteinColor: Color(0xFF1F8E80),
-    textStrong: Color(0xFF2B2A27),
+    textStrong: Color(0xFF172D25),
     // Darkened from #8A857C (~3.5:1) to ~4.6:1 so secondary text passes AA.
-    textMuted: Color(0xFF6E685E),
+    textMuted: Color(0xFF536B60),
   );
 
   static const dark = AppPalette(
     brightness: Brightness.dark,
-    canvas: Color(0xFF1B1A18),
-    surface: Color(0xFF252320),
-    surfaceMuted: Color(0xFF302D28),
-    border: Color(0xFF38352F),
+    canvas: Color(0xFF101C17),
+    surface: Color(0xFF192A22),
+    surfaceMuted: Color(0xFF24382D),
+    border: Color(0xFF30493B),
     shadow: Color(0x33000000),
     accent: Color(0xFF63E6AA),
     onAccent: Color(0xFF06281A),

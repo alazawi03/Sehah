@@ -39,6 +39,7 @@ class GetKcalGoalBreakdownUsecase {
     return KcalGoalBreakdownEntity.compute(
       user: user,
       userKcalAdjustment: config.userKcalAdjustment,
+      fixedDailyKcalGoal: config.fixedDailyKcalGoal,
       totalKcalActivities: totalKcalActivities,
       userCarbsGoalPct: config.userCarbGoalPct,
       userFatsGoalPct: config.userFatGoalPct,

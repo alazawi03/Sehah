@@ -47,6 +47,7 @@ import 'package:opennutritracker/core/utils/safe_url_launcher.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:opennutritracker/features/settings/presentation/widgets/diary_day_boundary_dialog.dart';
 import 'package:opennutritracker/features/settings/presentation/widgets/kcal_adjustment_dialog.dart';
+import 'package:opennutritracker/features/settings/presentation/widgets/fixed_daily_goal_dialog.dart';
 import 'package:opennutritracker/features/settings/presentation/widgets/kcal_goal_info_screen.dart';
 import 'package:opennutritracker/features/settings/presentation/widgets/macro_split_dialog.dart';
 import 'package:opennutritracker/features/settings/presentation/widgets/nutrient_goals_screen.dart';
@@ -324,6 +325,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   // ten nutrient goals, and the diary day boundary. Each
                   // is now its own focused entry so people can find the
                   // setting they want and only see the controls for it.
+                  SettingsTile(
+                    identifier: 'settings-fixed-daily-goal',
+                    palette: palette,
+                    icon: Icons.track_changes_rounded,
+                    title: S.of(context).sehahDailyGoalTitle,
+                    showChevron: true,
+                    onTap: () => showDialog<void>(context: context, builder: (_) => FixedDailyGoalDialog(settingsBloc: _settingsBloc, homeBloc: _homeBloc)),
+                  ),
                   SettingsTile(
                     identifier: 'settings-kcal-goal-info',
                     palette: palette,

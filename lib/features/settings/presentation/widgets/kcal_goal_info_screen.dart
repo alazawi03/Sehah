@@ -69,6 +69,13 @@ class _KcalGoalInfoScreenState extends State<KcalGoalInfoScreen> {
               vertical: Dimens.spacing16,
             ),
             children: [
+              if (breakdown.fixedDailyKcalGoal != null) ...[
+                Text(l10n.sehahFixedGoalDescription, style: Theme.of(context).textTheme.bodyMedium),
+                const SizedBox(height: Dimens.spacing16),
+                _ResultCard(breakdown: breakdown),
+                const SizedBox(height: Dimens.spacing12),
+                _MacroCard(breakdown: breakdown),
+              ] else ...[
               Text(
                 l10n.kcalGoalInfoIntro,
                 style: Theme.of(context).textTheme.bodyMedium,
@@ -115,6 +122,7 @@ class _KcalGoalInfoScreenState extends State<KcalGoalInfoScreen> {
                   label: Text(l10n.kcalGoalInfoLearnMoreLabel),
                 ),
               ),
+              ],
             ],
           );
         },

@@ -24,6 +24,7 @@ class GetKcalGoalUsecase {
   }) async {
     final user = userEntity ?? await _userRepository.getUserData();
     final config = await _configRepository.getConfig();
+    if (config.fixedDailyKcalGoal != null) return config.fixedDailyKcalGoal!;
     final totalKcalActivities =
         totalKcalActivitiesParam ??
         (await _userActivityRepository.getAllUserActivityByDate(

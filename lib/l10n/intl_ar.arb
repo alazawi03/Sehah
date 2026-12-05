@@ -850,5 +850,12 @@
       }
     }
   },
-  "ozUnit": "أونصة"
+  "ozUnit": "أونصة",
+  "sehahDailyGoalTitle": "هدف السعرات اليومي",
+  "sehahFixedGoalDescription": "يبقى هدفك اليدوي ثابتاً بدلاً من تغيّره مع الحساب التلقائي أو التمارين.",
+  "sehahAutomaticGoal": "استخدام الحساب التلقائي",
+  "sehahFixedGoal": "تحديد هدفي بنفسي",
+  "sehahFixedGoalHint": "أدخل رقماً موجباً لا يتجاوز 10,000 سعرة.",
+  "sehahFixedGoalSave": "حفظ الهدف",
+  "sehahFixedGoalLowWarning": "قد لا يغطي هدف السعرات المنخفض احتياجاتك. يُنصح باستشارة مختص."
 }
