@@ -271,5 +271,584 @@
   "aiAssistModelLabel": "النموذج",
   "aiAssistModelRecommendedLabel": "موصى به",
   "bulkAddWaitCancelLabel": "إلغاء",
-  "healthSyncDisclosureContinueAction": "متابعة"
+  "healthSyncDisclosureContinueAction": "متابعة",
+  "addToSectionLabel": "إضافة إلى {section}",
+  "@addToSectionLabel": {
+    "description": "Screen reader label of the plus at the foot of a meal or activity list, e.g. 'Add to Breakfast'.",
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
+  "calculationsMacrosDistribution": "{pctCarbs}% كربوهيدرات، {pctFats}% دهون، {pctProteins}% بروتين",
+  "@calculationsMacrosDistribution": {
+    "placeholders": {
+      "pctCarbs": {},
+      "pctFats": {},
+      "pctProteins": {}
+    }
+  },
+  "calculationsRecommendedLabel": "(موصى به)",
+  "calculationsTDEEIOM2006Label": "معادلة معهد الطب (2005)",
+  "calculationsTDEELabel": "معادلة إجمالي استهلاك الطاقة اليومي",
+  "calorieWidgetAccessibilityLabel": "{consumed} من {goal} سعرة حرارية",
+  "@calorieWidgetAccessibilityLabel": {
+    "description": "Spoken by VoiceOver for the iOS home-screen calorie widget.",
+    "placeholders": {
+      "consumed": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "calorieWidgetDescription": "السعرات المستهلكة اليوم وهدفك.",
+  "@calorieWidgetDescription": {
+    "description": "Subtitle of the calorie widget in the iOS widget gallery."
+  },
+  "calorieWidgetGoalLabel": "من {goal}",
+  "@calorieWidgetGoalLabel": {
+    "description": "Shown under the kcal eaten inside the calorie widget's progress ring, e.g. 'of 2000'.",
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "calorieWidgetOpenAppHint": "فتح التطبيق",
+  "@calorieWidgetOpenAppHint": {
+    "description": "Calorie widget placeholder, shown until the app has written today's figures."
+  },
+  "caloriesProfileAveragedLabel": "المرجع المتوسط (افتراضي)",
+  "caloriesProfileEstrogenTypicalLabel": "مرجع نمطي للإستروجين",
+  "caloriesProfileInfoBody": "لا يوجد مرجع منشور للسعرات لغير الثنائيين؛ فالمعادلات المرجعية مبنية على عينات من الذكور والإناث. نستخدم متوسط المعادلتين افتراضياً كنقطة بداية لا تتطلب الإفصاح عن تفاصيل إضافية عن جسمك. يمكنك ضبط السعرات من الإعدادات؛ فهذا تقدير أولي وليس قياساً دقيقاً.",
+  "caloriesProfileInfoTitle": "مرجع السعرات",
+  "caloriesProfileTestosteroneTypicalLabel": "مرجع نمطي للتستوستيرون",
+  "carbsLabelShort": "ك",
+  "cholesterolLabel": "الكوليسترول",
+  "chooseWeeklyWeightGoalLabel": "معدل تغير الوزن الأسبوعي",
+  "chooseWeightGoalLabel": "اختر هدف الوزن",
+  "clearOffCacheConfirmContent": "يحذف نتائج البحث والمسح المخزنة مؤقتاً من Open Food Facts وFDC. تُعاد تعبئة الذاكرة تلقائياً عند البحث والمسح. لن تتأثر وجباتك المخصصة.",
+  "clearOffCacheConfirmTitle": "مسح العناصر المخزنة مؤقتاً؟",
+  "clearOffCacheLabel": "مسح التخزين المؤقت",
+  "clearOffCacheSubtitle": "{count} عنصر · {size}",
+  "@clearOffCacheSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "cmLabel": "سم",
+  "codeCopiedLabel": "تم نسخ الرمز",
+  "copyCodeLabel": "نسخ الرمز",
+  "copyDialogTitle": "إلى أي نوع وجبة تريد النسخ؟",
+  "copyOrDeleteTimeDialogContent": "اختر «نسخ إلى اليوم» لنسخ الوجبة إلى اليوم أو «حذف» لحذفها.",
+  "copyOrDeleteTimeDialogTitle": "ماذا تريد أن تفعل؟",
+  "createCustomDialogContent": "هل تريد إنشاء عنصر غذائي مخصص؟",
+  "createCustomDialogTitle": "إنشاء عنصر غذائي مخصص؟",
+  "createRecipeTitle": "إنشاء وصفة",
+  "csvImportContributeOffAndroidLink": "أندرويد",
+  "csvImportContributeOffIosLink": "iOS",
+  "csvImportContributeOffPrefix": "هل لديك باركود؟ ساهم بإضافة المنتج إلى Open Food Facts ليستفيد الجميع:",
+  "csvImportErrorLabel": "تعذرت قراءة ملف CSV. تحقق من التنسيق وحاول مجدداً.",
+  "csvImportPartialLabel": "تم استيراد {imported} وجبة؛ وتخطي {skipped} صف بسبب بيانات غير صالحة.",
+  "@csvImportPartialLabel": {
+    "placeholders": {
+      "imported": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "csvImportSuccessLabel": "تم استيراد {count} وجبة.",
+  "@csvImportSuccessLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "customActivityDescription": "أدخل السعرات المحروقة مباشرة للتمارين غير المدرجة أو من جهاز تتبع اللياقة.",
+  "customActivityDescriptionKj": "أدخل الكيلوجول المحروق مباشرة للتمارين غير المدرجة أو من جهاز تتبع اللياقة.",
+  "customActivityKcalHint": "مثال: 250",
+  "customActivityKcalLabel": "السعرات المحروقة",
+  "customActivityName": "نشاط مخصص",
+  "customActivityNameFieldHint": "مثال: ركوب الدراجة مساءً",
+  "customActivityNameFieldLabel": "الاسم (اختياري)",
+  "customActivityPickFromTemplate": "اختر من القوالب المحفوظة",
+  "customActivitySaveAsTemplate": "احفظ قالباً للمرة القادمة",
+  "customActivityTemplatesEmpty": "لم تحفظ أي قوالب بعد. فعّل حفظ القالب لتتذكر نشاطك المخصص لاحقاً.",
+  "customMealBarcodeHint": "امسح الباركود أو اكتبه لاستدعاء هذه الوجبة لاحقاً",
+  "customMealBarcodeInvalid": "يجب أن يتكون الباركود من 8 إلى 14 رقماً",
+  "customMealBarcodeLabel": "الباركود",
+  "customMealBarcodeScanButton": "مسح الباركود",
+  "customMealFormAdvanced": "متقدم",
+  "customMealFormAdvancedHelp": "حدد الأحجام والقيم لكل 100 للحصول على حساب دقيق.",
+  "customMealFormModeLabel": "طريقة العرض",
+  "customMealFormSimple": "بسيط",
+  "customMealFormSimpleHelp": "أدخل إجمالي القيم لحصة واحدة.",
+  "customMealFormSimpleFieldHelper": "{unit} في حصة واحدة",
+  "@customMealFormSimpleFieldHelper": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "customMealsDeleteConfirmContent": "ستُحذف أيضاً جميع سجلات هذا الملف الشخصي التي تستخدم هذه الوجبة.",
+  "customMealsDeleteConfirmTitle": "حذف الوجبة المخصصة؟",
+  "customMealsEmptyLabel": "لا توجد وجبات مخصصة محفوظة بعد.",
+  "dailyKcalAdjustmentLabel": "تعديل السعرات اليومي:",
+  "dailyKjAdjustmentLabel": "تعديل الكيلوجول اليومي:",
+  "dataCollectionLabel": "إرسال تقارير الأعطال للمساعدة في إصلاح الأخطاء. لا تشمل سجل الطعام أو الوزن.",
+  "settingsDeleteAllDataLabel": "إعادة ضبط بيانات الملف الشخصي",
+  "settingsDeleteAllDataSubtitle": "الملف والوجبات والأنشطة وسجل الوزن وجلسات الصيام",
+  "settingsDeleteAllDataConfirmTitle": "إعادة ضبط بيانات الملف الشخصي؟",
+  "settingsDeleteAllDataConfirmContent": "يحذف هذا الملف والوجبات والأنشطة وسجل الوزن وجلسات الصيام للملف الحالي فقط. ويحذف أيضاً مفاتيح الذكاء الاصطناعي وعنوان الخادم المشتركين بين الملفات على هذا الجهاز. لا تتأثر الوجبات والوصفات وقوالب الأنشطة المشتركة ولا قواعد بيانات Open Food Facts وUSDA Food Data Central. لا يمكن التراجع.",
+  "policyChangeNoticeTitle": "حدّثنا سياسة الخصوصية",
+  "policyChangeNoticeBody": "لم تتغير وظائف التطبيق، بل تفاصيل الإفصاح عنها.\n\nأصبحنا نسمي الخدمات التي تستقبل عمليات البحث، وأضفنا قسماً لبيانات الصحة واستيراد التمارين الاختياري، وأوضحنا أن خادم البحث يسجل الموقع التقريبي مع الطلب ويحتفظ به 24 ساعة.\n\nيبقى سجلك على جهازك كما كان.",
+  "policyChangeNoticeReadAction": "قراءة السياسة",
+  "policyChangeNoticeDismissAction": "فهمت",
+  "settingsDeleteAllDataConfirmAction": "إعادة ضبط الملف",
+  "lowKcalWarningTitle": "هذا الهدف اليومي منخفض",
+  "lowKcalWarningBody": "لا يُنصح معظم البالغين بتناول أقل من {threshold} سعرة حرارية يومياً لفترة طويلة دون إشراف طبي. يُرجى استشارة مختص صحي قبل الالتزام بهذا الهدف المنخفض.",
+  "@lowKcalWarningBody": {
+    "placeholders": {
+      "threshold": {
+        "type": "int"
+      }
+    }
+  },
+  "lowKcalWarningViewDisclaimer": "عرض إخلاء المسؤولية",
+  "deleteSelectedRecipesConfirmTitle": "حذف {count} وصفة؟",
+  "@deleteSelectedRecipesConfirmTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteTimeDialogPluralContent": "هل تريد حذف جميع عناصر هذه الوجبة؟",
+  "deleteTimeDialogPluralTitle": "حذف العناصر؟",
+  "dialogCancelLabel": "إلغاء",
+  "dialogCopyLabel": "نسخ إلى اليوم",
+  "dialogDeleteLabel": "حذف",
+  "diaryMealKcalConsumedOfTarget": "{consumed} / {target} سعرة",
+  "@diaryMealKcalConsumedOfTarget": {
+    "placeholders": {
+      "consumed": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "diaryNutrientPanelDataDisclaimer": "تُجمع فقط المغذيات المسجلة في وجباتك. إذا لم تتوفر قيمة لأحد المغذيات فلا تُحتسب، ولذلك قد يكون الإجمالي أقل من الواقع.",
+  "driPanelInfoTitle": "المدخول المرجعي",
+  "driPanelInfoBody": "هذه الكميات المرجعية من توصيات معهد الطب للبالغين وتختلف حسب العمر والجنس. هي مرجع وليست هدفاً؛ فقد تختلف احتياجاتك.",
+  "driPanelInfoLinkLabel": "المصدر: المدخول الغذائي المرجعي لمعهد الطب",
+  "driPanelReferenceLabel": "المرجع {value}",
+  "@driPanelReferenceLabel": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "diarySortByCarbs": "الكربوهيدرات (من الأعلى إلى الأقل)",
+  "diarySortByFat": "الدهون (من الأعلى إلى الأقل)",
+  "diarySortByKcal": "السعرات (من الأعلى إلى الأقل)",
+  "diarySortByProtein": "البروتين (من الأعلى إلى الأقل)",
+  "diarySortByTime": "وقت الإضافة",
+  "dinnerExample": "مثال: شوربة، دجاج، مشروب...",
+  "discardChangesConfirmLabel": "تجاهل",
+  "discardChangesContent": "ستفقد التغييرات غير المحفوظة.",
+  "discardChangesTitle": "تجاهل التغييرات؟",
+  "disclaimerAcknowledgeLabel": "أفهم ذلك",
+  "disclaimerText": "Sehah المبني على OpenNutriTracker ليس تطبيقاً طبياً. البيانات المقدمة غير معتمدة ويجب استخدامها بحذر. حافظ على نمط حياة صحي واستشر مختصاً عند وجود مشكلات. لا يُنصح باستخدامه أثناء المرض أو الحمل أو الرضاعة. لعرض المراجع العلمية للحسابات اضغط أيقونة المعلومات في الرئيسية أو الملف الشخصي.",
+  "downloadSampleCsvAction": "وجبات نموذجية (CSV)",
+  "downloadSampleJsonAction": "وجبات نموذجية (JSON)",
+  "downloadSampleRecipesCsvAction": "وصفات نموذجية (CSV)",
+  "downloadSampleRecipesJsonAction": "وصفات نموذجية (JSON)",
+  "duplicateMealDialogContent": "تمت إضافة هذا الطعام إلى هذه الوجبة اليوم. هل تريد إضافته مرة أخرى؟",
+  "duplicateRecipeLabel": "تكرار",
+  "duplicateRecipeNameSuffix": "(نسخة)",
+  "editRecipeTitle": "تعديل وصفة",
+  "energyLabel": "الطاقة",
+  "energyLeftLabel": "المتبقي",
+  "energyTooMuchLabel": "الزائد",
+  "energyUnitKcalLabel": "سعرة حرارية (kcal)",
+  "energyUnitKjLabel": "كيلوجول (kJ)",
+  "errorFetchingProductData": "تعذر جلب بيانات المنتج",
+  "errorLoadingActivities": "تعذر تحميل الأنشطة",
+  "errorLoadingFavourites": "تعذر تحميل المفضلة",
+  "errorMealSave": "تعذر حفظ الوجبة. تحقق من المعلومات المدخلة.",
+  "errorOpeningBrowser": "تعذر فتح المتصفح",
+  "errorOpeningEmail": "تعذر فتح البريد الإلكتروني",
+  "errorProductNotFound": "لم يتم العثور على المنتج",
+  "exportAction": "تصدير",
+  "exportImportAppDataLabel": "تصدير واستيراد بيانات التطبيق",
+  "exportImportCsvRecipesNote": "يحفظ CSV الأنشطة وسجل الوجبات والأيام المتتبعة. الوصفات والمفضلة والصور المرفقة تُحفظ بصيغة JSON فقط.",
+  "exportImportDescription": "يمكنك تصدير بيانات التطبيق في ملف ZIP واستيرادها لاحقاً للنسخ الاحتياطي أو النقل إلى جهاز آخر.\n\nلا يستخدم التطبيق خدمة سحابية لتخزين بياناتك.",
+  "exportImportErrorLabel": "خطأ في التصدير أو الاستيراد",
+  "exportImportErrorUnreadableLabel": "تعذرت قراءة الملف المحدد. اختر ملف ZIP الذي صدره التطبيق.",
+  "exportImportErrorWriteFailedLabel": "تعذر حفظ الملف في الموقع المحدد. جرّب مجلداً آخر.",
+  "exportImportSuccessLabel": "تم التصدير أو الاستيراد بنجاح",
+  "fatLabelShort": "د",
+  "favouriteAddTooltip": "إضافة إلى المفضلة",
+  "favouriteRemoveTooltip": "إزالة من المفضلة",
+  "favouritesEmptySubtitle": "اضغط النجمة على أي طعام أو وجبة لحفظها هنا وتسجيلها بسهولة.",
+  "favouritesEmptyTitle": "لا توجد مفضلة بعد",
+  "favouritesLabel": "المفضلة",
+  "fiberLabel": "الألياف",
+  "flOzUnit": "أونصة سائلة",
+  "ftLabel": "قدم",
+  "inLabel": "بوصة",
+  "genderNonBinaryLabel": "غير ثنائي",
+  "gramMilliliterUnit": "غ/مل",
+  "gramUnit": "غ",
+  "homeDemoBannerLabel": "أنت تعرض بيانات تجريبية",
+  "homeDemoBannerAction": "إعداد ملفك الشخصي",
+  "homeDemoBannerConfirmTitle": "إعداد ملفك الخاص؟",
+  "homeDemoBannerConfirmContent": "ستُحذف البيانات التجريبية وستعد ملفك الخاص. لا يمكن التراجع.",
+  "trendsDailyAverageLabel": "المتوسط اليومي",
+  "trendsLabel": "التقدم",
+  "youLabel": "أنت",
+  "trendsDaysOnTrack": "أيام التزام هذا الأسبوع",
+  "trendsDayStreakLabel": "أيام متتالية",
+  "trendsBestStreakLabel": "أفضل سلسلة",
+  "trendsPerWeekSuffix": "/أسبوع",
+  "trendsWeeksToGoalLabel": "أسابيع إلى الهدف",
+  "importAction": "استيراد",
+  "importActivityConfirmContent": "ستُضاف هذه الأنشطة إلى اليوم.",
+  "importActivityConfirmTitle": "استيراد {count} نشاط؟",
+  "@importActivityConfirmTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importActivityLabel": "استيراد تمرين مشترك",
+  "importActivitySuccessLabel": "تم استيراد التمرين",
+  "importCustomFoodDataDescription": "استورد وجباتك من ملف CSV أو بلصق JSON. حمّل نموذجاً لمعرفة البنية والحقول المطلوبة.",
+  "importCustomFoodDataLabel": "استيراد بيانات طعام مخصصة",
+  "importMealConfirmContent": "ستُضاف هذه العناصر إلى {mealType}.",
+  "@importMealConfirmContent": {
+    "placeholders": {
+      "mealType": {
+        "type": "String"
+      }
+    }
+  },
+  "importMealConfirmTitle": "استيراد {count} عنصر؟",
+  "@importMealConfirmTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importMealErrorLabel": "رمز QR غير صالح",
+  "importMealLabel": "استيراد وجبة مشتركة",
+  "sharedMealParseLabel": "قراءة",
+  "sharedMealInvalidCodeLabel": "أدخل رمز وجبة مشتركة صالحاً.",
+  "sharedMealUnnamedLabel": "طعام بلا اسم",
+  "sharedMealUnavailableLabel": "غير متاح — سيتم تخطي العنصر.",
+  "sharedMealTotalLabel": "الإجمالي",
+  "sharedMealPartialTotalLabel": "الإجمالي (غير مكتمل)",
+  "importMealSuccessLabel": "تم استيراد الوجبة",
+  "importMealsCsvAction": "استيراد وجبات (CSV)",
+  "importMealsJsonAction": "استيراد وجبات (JSON)",
+  "importOffFetchFailedLabel": "تعذر جلب {count} عنصر من Open Food Facts.",
+  "@importOffFetchFailedLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importRecipeConfirmContent": "استيراد هذه الوصفة مع {count} مكون؟",
+  "@importRecipeConfirmContent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importRecipeErrorLabel": "تعذرت قراءة رمز الوصفة",
+  "importRecipeLabel": "استيراد وصفة",
+  "importRecipeSuccessLabel": "تم استيراد الوصفة",
+  "importRecipesCsvAction": "استيراد وصفات (CSV)",
+  "importRecipesJsonAction": "استيراد وصفات (JSON)",
+  "inconsistentNutritionWarningBody": "القيم غير متوافقة؛ السعرات المدخلة لا تطابق الطاقة الناتجة من الكربوهيدرات والدهون والبروتين. هل تريد الحفظ أم المراجعة؟",
+  "inconsistentNutritionWarningEdit": "مراجعة القيم",
+  "inconsistentNutritionWarningSaveAnyway": "الحفظ على أي حال",
+  "inconsistentNutritionWarningTitle": "الأرقام غير متوافقة",
+  "infoAddedActivityLabel": "تمت إضافة نشاط جديد",
+  "infoAddedIntakeLabel": "تمت إضافة مدخول جديد",
+  "ironLabel": "الحديد",
+  "itemDeletedSnackbar": "تم حذف العنصر",
+  "itemUpdatedSnackbar": "تم تحديث العنصر",
+  "kcalGoalInfoActivityExplanation": "تُضاف السعرات المحروقة من الأنشطة المسجلة إلى هدفك ليبقى العجز أو الفائض المخطط ثابتاً في أيام التمرين.",
+  "kcalGoalInfoActivitySection": "الخطوة 4 · تمارين اليوم",
+  "kcalGoalInfoAdjustmentExplanationFlat": "يطبق هدف الوزن تعديلاً يومياً ثابتاً: −500 سعرة للخسارة، +500 للزيادة، وصفر للمحافظة.",
+  "kcalGoalInfoAdjustmentExplanationWeekly": "يحدد المعدل الأسبوعي التعديل اليومي. يخزن كيلوغرام من دهون الجسم نحو 7700 سعرة، ولذلك يغير كل كيلوغرام أسبوعياً الهدف بنحو 1100 سعرة يومياً.",
+  "kcalGoalInfoAdjustmentSection": "الخطوة 2 · تعديل هدف الوزن",
+  "kcalGoalInfoAppliedAdjustmentLabel": "التعديل المطبق",
+  "kcalGoalInfoAveragedNote": "في المرجع المتوسط يكون إجمالي استهلاك الطاقة متوسط نتائج معادلتي الذكور والإناث.",
+  "kcalGoalInfoBaseAdjustmentLabel": "تعديل الهدف",
+  "kcalGoalInfoEstimateNote": "جميع المعادلات تقديرات على مستوى السكان وقد تختلف الاحتياجات الفردية. هدفك نقطة بداية وليس نصيحة طبية.",
+  "kcalGoalInfoFemaleReferenceLabel": "مرجع الإناث",
+  "kcalGoalInfoInputsSection": "مدخلاتك",
+  "kcalGoalInfoIntro": "يُحسب هدف السعرات اليومي من معادلات علمية منشورة باستخدام القيم أدناه. تعرض هذه الصفحة كل رقم يدخل في حساب هدف اليوم.",
+  "kcalGoalInfoLearnMoreLabel": "توثيق الحسابات الكامل",
+  "kcalGoalInfoMacroExplanation": "يُقسم هدف السعرات بين الكربوهيدرات والدهون والبروتين حسب النسب (افتراضياً 60% كربوهيدرات، 25% دهون، 15% بروتين، قابلة للتعديل). يوفر كل غرام كربوهيدرات أو بروتين 4 سعرات، والدهون 9 سعرات.",
+  "kcalGoalInfoMacroSection": "توزيع المغذيات الكبرى",
+  "kcalGoalInfoMaleReferenceLabel": "مرجع الذكور",
+  "kcalGoalInfoManualExplanation": "تعديل ثابت تحدده من الإعدادات إذا كانت احتياجاتك تختلف عن التقدير.",
+  "kcalGoalInfoManualSection": "الخطوة 3 · تعديل يدوي",
+  "kcalGoalInfoPaRowLabel": "معامل النشاط (PA)",
+  "kcalGoalInfoPalRowLabel": "مستوى النشاط البدني (PAL)",
+  "kcalGoalInfoResultSection": "هدف سعرات اليوم",
+  "kcalGoalInfoTaperNote": "بما أن تقليل التعديل قرب الهدف مفعّل، ينخفض التعديل تدريجياً عند اقترابك من الوزن المستهدف (الأثر الكامل فوق 5 كغ والمحافظة ضمن 1 كغ).",
+  "kcalGoalInfoTdeeExplanation": "يُقدّر إجمالي استهلاك الطاقة اليومي (TDEE) بمعادلة معهد الطب لعام 2005 من عمرك ووزنك وطولك ومستوى نشاطك.",
+  "kcalGoalInfoTdeeResultLabel": "إجمالي استهلاك طاقتك اليومي",
+  "kcalGoalInfoTdeeSection": "الخطوة 1 · طاقة المحافظة على الوزن (TDEE)",
+  "kcalLabel": "سعرة",
+  "kcalLeftLabel": "سعرة متبقية",
+  "kcalTooMuchLabel": "سعرة زائدة",
+  "kgLabel": "كغ",
+  "kjLabel": "كيلوجول",
+  "hourShortLabel": "س",
+  "@hourShortLabel": {
+    "description": "Short unit after a number of hours, e.g. '4 h', read by a screen reader on the day boundary slider."
+  },
+  "minuteShortLabel": "د",
+  "@minuteShortLabel": {
+    "description": "Short unit after a duration of activity in minutes, e.g. '30 min'."
+  },
+  "lbsLabel": "رطل",
+  "stLabel": "ستون",
+  "lunchExample": "مثال: بيتزا، سلطة، أرز...",
+  "macroDistributionLabel": "توزيع المغذيات الكبرى:",
+  "magnesiumLabel": "المغنيسيوم",
+  "mealBrandsLabel": "العلامات التجارية",
+  "mealDetailCurrentSelectionLabel": "(+{kcal} سعرة للتحديد الحالي)",
+  "@mealDetailCurrentSelectionLabel": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "mealDetailDayTotalLabel": "إجمالي اليوم: {consumed} / {goal}",
+  "@mealDetailDayTotalLabel": {
+    "placeholders": {
+      "consumed": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "mealNameValidationError": "يجب أن يحتوي اسم الوجبة على حرف واحد على الأقل",
+  "mealNutrientsPerQtyLabel": "لكل {qty} {unit}",
+  "@mealNutrientsPerQtyLabel": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "mealPatternFiveSmall": "خمس وجبات صغيرة",
+  "mealPatternMediterranean": "متوسطي",
+  "mealPatternOmad": "وجبة واحدة يومياً",
+  "mealPatternPresetsLabel": "إعدادات سريعة",
+  "mealPatternStandard": "قياسي",
+  "mealPatternTwoMeal": "وجبتان",
+  "mealSizeLabelImperial": "حجم العبوة (أونصة/أونصة سائلة)",
+  "micronutrientsLabel": "المغذيات الدقيقة",
+  "milliliterUnit": "مل",
+  "missingProductInfo": "بيانات السعرات أو المغذيات الكبرى المطلوبة غير متوفرة",
+  "missingProductInfoFields": "الناقص: {fields}",
+  "@missingProductInfoFields": {
+    "description": "Under the missing-information warning on the food detail screen; names the required values the food lacks. {fields} is a comma-separated list of the nutrient labels, e.g. 'Missing: fat, protein'.",
+    "placeholders": {
+      "fields": {
+        "type": "String",
+        "example": "fat, protein"
+      }
+    }
+  },
+  "monounsaturatedFatLabel": "الدهون الأحادية غير المشبعة",
+  "newCustomMealLabel": "طعام مخصص جديد",
+  "niacinLabel": "النياسين (B3)",
+  "noActivityRecentlyAddedLabel": "لا يوجد نشاط مضاف مؤخراً",
+  "noMealsRecentlyAddedLabel": "لا توجد وجبات مضافة مؤخراً",
+  "noResultsFound": "لم يتم العثور على نتائج",
+  "noResultsSubtitle": "لم نجد طعاماً مطابقاً. جرّب اسماً آخر أو امسح الباركود أو أنشئ طعامك المخصص.",
+  "noResultsScanBarcode": "مسح الباركود",
+  "noResultsCreateCustomFood": "إنشاء طعام مخصص",
+  "noResultsSearchAll": "البحث في الكل",
+  "partialResultsNotice": "لم يستجب أحد مصادر الطعام؛ قد تكون بعض النتائج مفقودة.",
+  "partialResultsAllSourcesDownNotice": "لم يستجب أي مصدر طعام عبر الإنترنت. نعرض الأطعمة المحفوظة فقط.",
+  "notAvailableLabel": "غير متاح",
+  "nothingAddedLabel": "لم تتم إضافة شيء",
+  "notificationsDailyReminderBody": "لا تنس تسجيل وجباتك اليوم!",
+  "notificationsDailyReminderChannelName": "التذكيرات اليومية",
+  "notificationsDailyReminderChannelDescription": "تذكير يومي بتسجيل الوجبات",
+  "notificationsDailyReminderTitle": "Sehah",
+  "notificationsPermissionDeniedSnack": "لم يُمنح إذن الإشعارات.",
+  "nutrientPanelAllHiddenLabel": "جميع المغذيات مخفية — فعّل بعضها في الإعدادات ← المغذيات.",
+  "nutrientPanelLimitLabel": "الحد",
+  "nutrientPanelDayLabel": "يوم",
+  "nutrientPanelWeekLabel": "أسبوع",
+  "nutritionInfoLabel": "المعلومات الغذائية",
+  "nutritionalStatusNormalWeight": "وزن طبيعي",
+  "nutritionalStatusObeseClassI": "السمنة من الدرجة الأولى",
+  "nutritionalStatusObeseClassII": "السمنة من الدرجة الثانية",
+  "nutritionalStatusObeseClassIII": "السمنة من الدرجة الثالثة",
+  "nutritionalStatusPreObesity": "زيادة الوزن",
+  "nutritionalStatusRiskAverage": "متوسط",
+  "nutritionalStatusRiskIncreased": "مرتفع",
+  "nutritionalStatusRiskLabel": "خطر الأمراض المصاحبة: {riskValue}",
+  "@nutritionalStatusRiskLabel": {
+    "placeholders": {
+      "riskValue": {
+        "type": "String"
+      }
+    }
+  },
+  "nutritionalStatusRiskLow": "منخفض\n(لكن خطر مشكلات صحية أخرى مرتفع)",
+  "nutritionalStatusRiskModerate": "معتدل",
+  "nutritionalStatusRiskSevere": "شديد",
+  "nutritionalStatusRiskVerySevere": "شديد جداً",
+  "nutritionalStatusUnderweight": "نقص الوزن",
+  "offDisclaimer": "تأتي بيانات التطبيق من قاعدة Open Food Facts. لا نضمن دقة المعلومات أو اكتمالها أو موثوقيتها. تُقدّم البيانات كما هي ولا يتحمل مصدرها المسؤولية عن الأضرار الناتجة عن استخدامها.",
+  "onboardingAdultEquationNotice": "تُحسب أهداف السعرات بمعادلات مرجعية للبالغين. لمن هم دون 19 عاماً، راجع النتيجة مع طبيب أو اختصاصي تغذية.",
+  "onboardingBlockedActivitySnack": "اختر مستوى نشاطك للمتابعة",
+  "onboardingBlockedBodySnack": "أدخل طولاً ووزناً صالحين للمتابعة",
+  "onboardingBlockedDemoPolicySnack": "وافق على سياسة الخصوصية لتجربة التطبيق",
+  "onboardingBlockedGoalSnack": "اختر هدف الوزن للمتابعة",
+  "onboardingBlockedOverviewSnack": "بعض التفاصيل ناقصة. ارجع وأكمل الخطوات السابقة.",
+  "onboardingBlockedPolicySnack": "وافق على سياسة الخصوصية للمتابعة",
+  "onboardingBlockedProfileSnack": "حدد جنسك وأدخل تاريخ ميلادك للمتابعة",
+  "onboardingFoodSourcesEnabledCount": "تم تفعيل {enabled} من {total}",
+  "@onboardingFoodSourcesEnabledCount": {
+    "placeholders": {
+      "enabled": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingGoalSuggestedBadge": "مقترح",
+  "onboardingGoalSuggestionBmi": "مؤشر كتلة جسمك {bmi} — تصنيف منظمة الصحة العالمية: {status}.",
+  "@onboardingGoalSuggestionBmi": {
+    "placeholders": {
+      "bmi": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingGoalSuggestionTarget": "بناءً على الوزن المستهدف الذي أدخلته.",
+  "onboardingHeightExampleHintCm": "مثال: 170",
+  "onboardingHeightExampleHintFt": "مثال: 5.8",
+  "onboardingHealthyRangeApply": "استخدم {weight}",
+  "@onboardingHealthyRangeApply": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingHealthyRangeLabel": "النطاق الصحي لطول {height}: {range}",
+  "@onboardingHealthyRangeLabel": {
+    "placeholders": {
+      "height": {
+        "type": "String"
+      },
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingHealthyRangeSource": "منظمة الصحة العالمية، مؤشر كتلة الجسم 18.5–24.9",
+  "onboardingImplausibleChange": "تغيير",
+  "onboardingImplausibleHeightBody": "الطول {value} غير معتاد. هل تريد الاحتفاظ به؟",
+  "@onboardingImplausibleHeightBody": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingImplausibleKeep": "احتفاظ",
+  "onboardingImplausibleTitle": "تحقق من هذه القيمة",
+  "onboardingImplausibleWeightBody": "الوزن {value} غير معتاد. هل تريد الاحتفاظ به؟",
+  "@onboardingImplausibleWeightBody": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingIntroSourcesLinkLabel": "اقرأ مصادر الحسابات الطبية",
+  "onboardingKjPerDayLabel": "كيلوجول يومياً",
+  "onboardingNonBinaryDisclaimer": "لا يوجد مرجع منشور للسعرات لغير الثنائيين؛ نستخدم افتراضياً متوسط معادلتي الذكور والإناث كنقطة بداية وليس تقديراً دقيقاً. يمكنك الضبط من الإعدادات ← الحسابات.",
+  "onboardingSaveUserError": "إدخال غير صحيح، حاول مجدداً",
+  "onboardingTargetWeightSubtitle": "هل تسعى إلى وزن معين؟ يمكنك تركه فارغاً أو تغييره لاحقاً من الملف الشخصي.",
+  "onboardingTryDemoSubtitle": "تخطّ الإعداد واستكشف التطبيق ببيانات تجريبية. وافق أولاً على سياسة الخصوصية.",
+  "onboardingTryDemoDisclaimer": "يستخدم بيانات خيالية فقط. تبقى تقارير الأعطال معطلة ما لم تفعّلها لاحقاً. قد تستخدم الصور النموذجية والبحث الإنترنت.",
+  "onboardingTryDemoError": "تعذر إعداد التجربة. حاول مجدداً.",
+  "onboardingWeightExampleHintKg": "مثال: 60",
+  "onboardingWeightExampleHintLbs": "مثال: 132",
+  "onboardingFoodUnitsSubtitle": "كيف تسجل الطعام والشراب",
+  "onboardingWrongHeightLabel": "أدخل طولاً صحيحاً",
+  "onboardingWrongWeightLabel": "أدخل وزناً صحيحاً",
+  "onboardingPageProgressSemantic": "الصفحة {current} من {total}",
+  "@onboardingPageProgressSemantic": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingMacrosChangeLaterHint": "يمكنك تغيير هذه القيم لاحقاً من الإعدادات ← {category} ← {item}.",
+  "@onboardingMacrosChangeLaterHint": {
+    "description": "Under the macro gram targets on the onboarding overview. Says the values are not edited here and where they can be changed. {category} is the Settings group name and {item} the row name, both filled in from their own strings.",
+    "placeholders": {
+      "category": {
+        "type": "String",
+        "example": "Goals & nutrition"
+      },
+      "item": {
+        "type": "String",
+        "example": "Macro split"
+      }
+    }
+  },
+  "ozUnit": "أونصة"
 }
