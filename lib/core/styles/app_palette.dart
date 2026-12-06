@@ -59,9 +59,9 @@ class AppPalette {
     carbsColor: Color(0xFFB87410),
     fatColor: Color(0xFFD05536),
     proteinColor: Color(0xFF1F8E80),
-    textStrong: Color(0xFF172D25),
+    textStrong: Color(0xFF10271D),
     // Darkened from #8A857C (~3.5:1) to ~4.6:1 so secondary text passes AA.
-    textMuted: Color(0xFF536B60),
+    textMuted: Color(0xFF405C4F),
   );
 
   static const dark = AppPalette(
@@ -76,8 +76,8 @@ class AppPalette {
     carbsColor: Color(0xFFF2B45A),
     fatColor: Color(0xFFFF937B),
     proteinColor: Color(0xFF49C9B8),
-    textStrong: Color(0xFFECE8E1),
-    textMuted: Color(0xFFA39E94),
+    textStrong: Color(0xFFF0F8F3),
+    textMuted: Color(0xFFB7CDC0),
   );
 
   /// Returns a copy with the accent swapped for [newAccent] (accent picker or a
@@ -85,7 +85,16 @@ class AppPalette {
   /// colours are untouched, so only the one vivid role follows the user.
   /// The text colour on the accent comes from [readableOn].
   AppPalette withAccent(Color newAccent) {
-    final onNew = readableOn(newAccent);
+    // Accent is used for text, icons and buttons. Keep it readable on
+    // every neutral surface, even when the user selects a very pale or dark hue.
+    final anchor = brightness == Brightness.light ? Colors.black : Colors.white;
+    var adjusted = newAccent.withValues(alpha: 1);
+    for (var i = 1; i <= 100; i++) {
+      if ([canvas, surface, surfaceMuted].every(
+          (background) => _contrastRatio(adjusted, background) >= 4.5)) break;
+      adjusted = Color.lerp(newAccent.withValues(alpha: 1), anchor, i / 100)!;
+    }
+    final onNew = readableOn(adjusted);
     return AppPalette(
       brightness: brightness,
       canvas: canvas,
@@ -93,7 +102,7 @@ class AppPalette {
       surfaceMuted: surfaceMuted,
       border: border,
       shadow: shadow,
-      accent: newAccent,
+      accent: adjusted,
       onAccent: onNew,
       carbsColor: carbsColor,
       fatColor: fatColor,
@@ -132,11 +141,11 @@ class AppPalette {
         primaryContainer: accent,
         onPrimaryContainer: onAccent,
         secondary: proteinColor,
-        onSecondary: onAccent,
+        onSecondary: readableOn(proteinColor),
         secondaryContainer: surfaceMuted,
         onSecondaryContainer: textStrong,
         tertiary: carbsColor,
-        onTertiary: onAccent,
+        onTertiary: readableOn(carbsColor),
         tertiaryContainer: surfaceMuted,
         onTertiaryContainer: textStrong,
         error: brightness == Brightness.light ? const Color(0xFFC4453A) : const Color(0xFFFFB4AB),
@@ -151,6 +160,9 @@ class AppPalette {
         onSurfaceVariant: textMuted,
         outline: border,
         outlineVariant: border,
+        inverseSurface: textStrong,
+        onInverseSurface: canvas,
+        inversePrimary: brightness == Brightness.light ? const Color(0xFF63E6AA) : const Color(0xFF076B55),
         surfaceTint: Colors.transparent,
         shadow: shadow,
       );

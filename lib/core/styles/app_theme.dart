@@ -38,6 +38,10 @@ ThemeData buildAppTheme(AppPalette p) {
   const pill = StadiumBorder();
   return ThemeData(
     useMaterial3: true,
+    brightness: p.brightness,
+    iconTheme: IconThemeData(color: p.textStrong),
+    primaryIconTheme: IconThemeData(color: p.onAccent),
+    textSelectionTheme: TextSelectionThemeData(cursorColor: p.accent, selectionColor: p.accent.withValues(alpha: 0.26), selectionHandleColor: p.accent),
     colorScheme: scheme,
     scaffoldBackgroundColor: p.canvas,
     textTheme: text,
@@ -64,6 +68,8 @@ ThemeData buildAppTheme(AppPalette p) {
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: p.surface,
       indicatorColor: p.accent.withValues(alpha: 0.16),
+      labelTextStyle: WidgetStateProperty.resolveWith((states) => text.labelSmall?.copyWith(color: states.contains(WidgetState.selected) ? p.accent : p.textMuted)),
+      iconTheme: WidgetStateProperty.resolveWith((states) => IconThemeData(color: states.contains(WidgetState.selected) ? p.accent : p.textMuted)),
       elevation: 0,
       height: 72,
       labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
@@ -84,7 +90,7 @@ ThemeData buildAppTheme(AppPalette p) {
         foregroundColor: p.onAccent,
         minimumSize: const Size(64, Dimens.minTouchTarget),
         shape: pill,
-        textStyle: text.labelLarge,
+        textStyle: text.labelLarge?.copyWith(color: null),
         elevation: 0,
       ),
     ),
@@ -96,6 +102,10 @@ ThemeData buildAppTheme(AppPalette p) {
       ),
     ),
     inputDecorationTheme: InputDecorationThemeData(
+      labelStyle: text.bodyMedium?.copyWith(color: p.textMuted),
+      hintStyle: text.bodyMedium?.copyWith(color: p.textMuted),
+      prefixIconColor: p.textMuted,
+      suffixIconColor: p.textMuted,
       filled: true,
       fillColor: p.surfaceMuted,
       contentPadding: const EdgeInsets.symmetric(horizontal: Dimens.spacing16, vertical: Dimens.spacing12),
@@ -107,12 +117,15 @@ ThemeData buildAppTheme(AppPalette p) {
       ),
     ),
     chipTheme: ChipThemeData(
+      labelStyle: text.labelMedium?.copyWith(color: p.textStrong),
       shape: const StadiumBorder(),
       backgroundColor: p.surfaceMuted,
       side: BorderSide.none,
     ),
     dialogTheme: DialogThemeData(
       backgroundColor: p.surface,
+      titleTextStyle: text.titleLarge,
+      contentTextStyle: text.bodyMedium,
       surfaceTintColor: Colors.transparent,
       shape: const RoundedRectangleBorder(borderRadius: Dimens.borderRadiusL),
     ),
@@ -147,7 +160,8 @@ ThemeData buildAppTheme(AppPalette p) {
         ),
       ),
     ),
-    listTileTheme: const ListTileThemeData(shape: RoundedRectangleBorder(borderRadius: Dimens.borderRadiusM)),
+    listTileTheme: ListTileThemeData(textColor: p.textStrong, iconColor: p.textMuted, shape: const RoundedRectangleBorder(borderRadius: Dimens.borderRadiusM)),
+    snackBarTheme: SnackBarThemeData(backgroundColor: scheme.inverseSurface, contentTextStyle: text.bodyMedium?.copyWith(color: scheme.onInverseSurface), actionTextColor: scheme.inversePrimary),
     bottomSheetTheme: BottomSheetThemeData(
       backgroundColor: p.surface,
       surfaceTintColor: Colors.transparent,
