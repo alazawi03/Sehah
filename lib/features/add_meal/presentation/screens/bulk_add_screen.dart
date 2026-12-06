@@ -1614,7 +1614,7 @@ class _BulkAddScreenState extends State<BulkAddScreen> {
       AiProvider.ownServer =>
         S.of(context).bulkAddPhotoDisclosureOwnServer(destination.name),
     };
-    final shouldOpenCamera = await showModalBottomSheet<bool>(
+    final imageSource = await showModalBottomSheet<ImageSource>(
       context: context,
       builder: (sheetContext) => SafeArea(
         child: Wrap(
@@ -1639,18 +1639,26 @@ class _BulkAddScreenState extends State<BulkAddScreen> {
               child: ListTile(
                 leading: const Icon(Icons.photo_camera_rounded),
                 title: Text(S.of(sheetContext).mealImageTakePhoto),
-                onTap: () => Navigator.of(sheetContext).pop(true),
+                onTap: () => Navigator.of(sheetContext).pop(ImageSource.camera),
+              ),
+            ),
+            Semantics(
+              identifier: 'bulk-add-photo-gallery',
+              child: ListTile(
+                leading: const Icon(Icons.photo_library_outlined),
+                title: Text(S.of(sheetContext).mealImagePickFromGallery),
+                onTap: () => Navigator.of(sheetContext).pop(ImageSource.gallery),
               ),
             ),
           ],
         ),
       ),
     );
-    if (shouldOpenCamera != true || !mounted) return;
+    if (imageSource == null || !mounted) return;
 
     final XFile? picked;
     try {
-      picked = await ImagePicker().pickImage(source: ImageSource.camera);
+      picked = await ImagePicker().pickImage(source: imageSource);
     } catch (e, stackTrace) {
       _log.warning('Opening the meal photo camera failed', e, stackTrace);
       if (!mounted) return;

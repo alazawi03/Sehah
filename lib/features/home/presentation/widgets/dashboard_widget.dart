@@ -1,5 +1,6 @@
 import 'package:animated_flip_counter/animated_flip_counter.dart';
 import 'package:flutter/material.dart';
+import 'package:opennutritracker/features/home/presentation/widgets/sehah_coach.dart';
 import 'package:opennutritracker/core/presentation/widgets/app_card.dart';
 import 'package:opennutritracker/core/styles/app_palette.dart';
 import 'package:opennutritracker/core/styles/dimens.dart';
@@ -182,6 +183,8 @@ class _DashboardWidgetState extends State<DashboardWidget> {
               ],
             ),
           ),
+          const SizedBox(height: Dimens.spacing12),
+          SehahCoachCard(totals: SehahNutritionTotals(goal: widget.totalKcalDaily, eaten: widget.totalKcalSupplied, proteinGoal: widget.totalProteinsGoal, protein: widget.totalProteinsIntake, carbsGoal: widget.totalCarbsGoal, carbs: widget.totalCarbsIntake, fatGoal: widget.totalFatsGoal, fat: widget.totalFatsIntake)),
           const SizedBox(height: Dimens.spacing12),
           Row(
             children: [

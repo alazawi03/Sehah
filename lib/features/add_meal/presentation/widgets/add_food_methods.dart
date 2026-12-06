@@ -83,7 +83,7 @@ class AddFoodMethodTiles extends StatelessWidget {
             selected: describeOpen,
             child: _MethodTile(
               // The sparkle reads as AI on its own, so it goes with the badge.
-              icon: showAi ? Icons.auto_awesome_rounded : Icons.notes_rounded,
+              icon: Icons.mic_rounded,
               label: s.addMealDescribeLabel,
               background: describeOpen
                   ? Color.alphaBlend(

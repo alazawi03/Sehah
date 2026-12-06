@@ -136,6 +136,7 @@ class VoiceInputButtonState extends State<VoiceInputButton> {
     DictationLanguage(Localizations.localeOf(context).languageCode),
     for (final locale in WidgetsBinding.instance.platformDispatcher.locales)
       DictationLanguage(locale.languageCode),
+    const DictationLanguage('ar'),
     DictationLanguage.english,
   }.toList();
 

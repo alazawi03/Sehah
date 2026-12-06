@@ -12,6 +12,7 @@ class DictationLanguage {
 
   /// Region tried when the device lists no recognizer locale for [code].
   static const _defaultRegions = {
+    'ar': 'BH',
     'cs': 'CZ',
     'da': 'DK',
     'de': 'DE',
